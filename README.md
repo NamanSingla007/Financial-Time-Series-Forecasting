@@ -133,14 +133,4 @@ The model trains for 50 epochs with the following loss progression:
 - **[NumPy](https://numpy.org/)** — Numerical computing
 - **[Matplotlib](https://matplotlib.org/)** — Visualization
 
----
 
-## 📝 License
-
-This project is open-source and available under the [MIT License](LICENSE).
-
----
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome! Feel free to open an issue or submit a pull request.
